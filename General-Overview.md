@@ -24,3 +24,13 @@ This folder is responsible for preparing URLs for each function to be used by th
 2. Firebase
 3. Node.js 
 4. Xampp
+
+## Running the Project
+> This part is specific to the Linux system
+_To run Xampp on a Linux system_
+`sudo /opt/lampp/lampp start`
+
+_Running the code_
+` npm run dev`
+
+> Make sure your NVM version is greater than 18.0.0.
