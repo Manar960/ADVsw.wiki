@@ -94,9 +94,9 @@ The URL for each feature, the request body, and the corresponding response will 
 **_image_**:\
 ![image](https://github.com/Manar960/ADVsw/assets/93814390/ab3e2e18-4180-4894-a6ee-d2691c100f83)
 
-### Update a user's profile by ID
+### DELETE a user's profile by ID
 **_URL_**:\
-**PUT**
+**DELETE**
 > http://localhost:3000/api/users/{UserID}
 
 
