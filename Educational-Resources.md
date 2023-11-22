@@ -20,11 +20,11 @@ Offer educational resources, articles, and guides on environmental topics to rai
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/1.png?raw=true)
 
-2- ![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/resources/searc?title=Introduction%20to%20Environmental%20Science-gray)
+![GET Status](https://img.shields.io/badge/GET-http%3A%2F%2Flocalhost%3A3000%2Fapi%2Fresources%2Fsearch%3Ftitle%3DIntroduction%2520to%2520Environmental%2520Science-gray)
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/2.png?raw=true)
 
-3- ![POST Status](https://img.shields.io/badge/POST-http://localhost:3000/api/resources/7-yallow)
+3- ![POST Status](https://img.shields.io/badge/POST-http://localhost:3000/api/resources/7-blue)
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/3.png?raw=true)
 
@@ -32,7 +32,7 @@ Offer educational resources, articles, and guides on environmental topics to rai
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/4.png?raw=true)
 
-5- ![DELETE Status](https://img.shields.io/badge/DELETE -http://localhost:3000/api/resources/7-red)
+![DELETE Status](https://img.shields.io/badge/DELETE%20-http%3A%2F%2Flocalhost%3A3000%2Fapi%2Fresources%2F7-red)
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/5.png?raw=true)
 
