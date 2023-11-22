@@ -16,23 +16,23 @@ Offer educational resources, articles, and guides on environmental topics to rai
 
 # Testing
 
-1- <`Get`> `http://localhost:3000/api/resources` 
+1- ![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/resources-blue) 
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/1.png?raw=true)
 
-2- <`Get`> `http://localhost:3000/api/resources/searc?title=Introduction%20to%20Environmental%20Science`
+2- ![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/resources/searc?title=Introduction%20to%20Environmental%20Science-gray)
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/2.png?raw=true)
 
-3- <`Post`> `http://localhost:3000/api/resources`
+3- ![POST Status](https://img.shields.io/badge/POST-http://localhost:3000/api/resources/7-yallow)
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/3.png?raw=true)
 
-4- <`Put`> `http://localhost:3000/api/resources/7`
+4- ![PUT Status](https://img.shields.io/badge/PUT-http://localhost:3000/api/resources/7-green)
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/4.png?raw=true)
 
-5- <`Delete`> `http://localhost:3000/api/resources/7`
+5- ![DELETE Status](https://img.shields.io/badge/DELETE -http://localhost:3000/api/resources/7-red)
 
 ![](https://github.com/Manar960/ADVsw/blob/main/images/5.png?raw=true)
 
