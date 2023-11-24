@@ -1,8 +1,4 @@
-Welcome to the ADVsw wiki!
 
-//# Project Title
-
-//![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/resources/7-blue)
 # General Overview
 
 ## Project Structure
@@ -36,6 +32,6 @@ _To run Xampp on a Linux system_
 `sudo /opt/lampp/lampp start`
 
 _Running the code_
-` npm run dev`
+`npm run dev`
 
 > Make sure your NVM version is greater than 18.0.0.
