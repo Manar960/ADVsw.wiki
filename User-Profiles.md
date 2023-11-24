@@ -6,6 +6,7 @@ This feature is responsible for registering user data including **UserID**, **Us
 | URL | Method | Description |
 |----------|----------|----------|
 | `/api/users/` | `Post` |  Create a new user|
+| `/api/login/` | `Post` |  Create a new user|
 | `/api/users/{UserID}` | `Get` | Get a user's profile by `<ID>` |
 | `/api/users/search?interests={interests}&location={location}` | `Get` | Get a user's profile by `<interests OR location>` |
 | `/api/users/{UserID}` | `Put` | Update a user's profile by <`ID` >|
@@ -17,6 +18,11 @@ This feature is responsible for registering user data including **UserID**, **Us
 ![image](https://github.com/Manar960/ADVsw/assets/93814390/46545fff-6d7d-4faf-b03a-0711d37973bd)
 
 ***
+![POST Status](https://img.shields.io/badge/POST-http://localhost:3000/api/users/login-blue) 
+![image](https://github.com/Manar960/ADVsw/assets/93814390/4a40e783-9fdd-49ab-a513-3f14bba596b7)
+
+***
+
 
 ![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/users/5-blue)
 ![image](https://github.com/Manar960/ADVsw/assets/93814390/334f71c8-4d5c-4bb8-a07d-b69ad996da70)
