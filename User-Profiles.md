@@ -1,5 +1,5 @@
 # User Profiles
-## Description
+# Description
 This feature is responsible for registering user data including **UserID**, **Username**, **Email**, **location**, and **interests**. It also allows users to delete their data if they wish, as well as the ability to edit their information or query other users.
 # APIs
 **Routes APIs**
@@ -33,7 +33,7 @@ This feature is responsible for registering user data including **UserID**, **Us
 
 ***
 
-![PUT Status](https://img.shields.io/badge/PUT-http://localhost:3000/api/users/{UserID}-green)
+![PUT Status](https://img.shields.io/badge/PUT-http://localhost:3000/api/users/5-green)
 ![image](https://github.com/Manar960/ADVsw/assets/93814390/ab3e2e18-4180-4894-a6ee-d2691c100f83)
 
 ***
