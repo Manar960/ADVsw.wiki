@@ -1,0 +1,22 @@
+# Open Data Access
+# Description
+APIs for researchers, scientists, and organizations to access the aggregated environmental data for research and analysis.
+# APIs
+**Routes APIs**
+| URL | Method | Description |
+|----------|----------|----------|
+| `/api/openData/environmentData` | `Get` | Get All Environment Data` |
+| `/api/openData/data/Note` | `Get` | Get Environment Data by `< Note>` |
+| `/api/openData/analysis` | `Get` | analyze Environment Data by |
+
+# Testing
+![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/openData/environmentData-blue)
+![image](https://github.com/Manar960/ADVsw/assets/93814390/f4681905-7df6-451d-b97b-10f5e505f787)
+
+***
+![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/openData/data/Note?note=No notable observations-blue)
+![image](https://github.com/Manar960/ADVsw/assets/93814390/5d4c9d05-8e3b-4574-af32-f27752367d8d)
+***
+![GET Status](https://img.shields.io/badge/GET-http://localhost:3000/api/openData/data/Note?note=No notable observations-blue)
+![image](https://github.com/Manar960/ADVsw/assets/93814390/ced1fe79-044e-4a77-82e2-0857372054f3)
+***
