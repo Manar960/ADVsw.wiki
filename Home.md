@@ -9,7 +9,7 @@
 
 3. **Router Folder:**
 This folder is responsible for preparing URLs for each function to be used by the API.
-4. ** Middle ware  Folder:**
+4. **Middle ware  Folder:**
  Contains the authentication code
 
 ***
