@@ -9,10 +9,12 @@
 
 3. **Router Folder:**
 This folder is responsible for preparing URLs for each function to be used by the API.
+4. ** Middle ware  Folder:**
+ Contains the authentication code
 
 ***
+![image](https://github.com/Manar960/ADVsw/assets/93814390/1de088a6-ff49-4274-ae0e-0f6e9078928b)
 
-![image](https://github.com/Manar960/ADVsw/assets/93814390/305e1b32-e0e2-4e1e-a709-f72fd2907555)
 > The format of the files in the text editor.
 
 ***
