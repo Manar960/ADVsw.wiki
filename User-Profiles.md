@@ -1,6 +1,11 @@
 # User Profiles
 # Description
 This feature is responsible for registering user data including **UserID**, **Username**, **Email**, **location**, and **interests**. It also allows users to delete their data if they wish, as well as the ability to edit their information or query other users.
+> The email should follow a specific format that the user must enter within the designated form.
+
+> The password must consist of at least 8 characters, including one uppercase letter, and it should contain symbols and numbers.
+
+> We rely on session variables in our project to ensure user permissions
 # APIs
 **Routes APIs**
 | URL | Method | Description |
