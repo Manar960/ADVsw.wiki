@@ -18,6 +18,7 @@ This part is responsible for collecting user data, either by manually inputting 
 | `/api/dataSources/{DataSourceID}` | `Delete` | Delete a DataSource profile by <`ID` >|
 | `/api/environment/{EnvironmentID}` | `Delete` | DELETE Environment by <`ID` >|
 | `/api/img/{fileName}/{imageName}` | `Delete` | Delete image|
+
 ***
 # Testing
 ![POST Status](https://img.shields.io/badge/POST-http://localhost:3000/api/dataSources-blue) 
