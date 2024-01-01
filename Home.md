@@ -27,6 +27,8 @@ This folder is responsible for preparing URLs for each function to be used by th
 2. Firebase
 3. Node.js 
 4. Xampp
+5. Vscode
+6. Docker
 
 ## Running the Project
 > This part is specific to the Linux system
