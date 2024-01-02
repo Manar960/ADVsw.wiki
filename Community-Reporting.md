@@ -7,7 +7,7 @@ Allow users to report environmental issues, such as pollution,deforestation, or 
 |----------|----------|----------|
 | `/api/report/` | `Post` |  Create a new report|
 | `/api/report/{reportId}` | `Get` |  Get report by `<ID>|
-| `/api/report/{UserID}` | `Get` | Get report by `<UserID>` |
+| `/api/report/users/{UserID}` | `Get` | Get report by `<UserID>` |
 | `/api/report/{reportId}` | `Put` | Update report by <`ID` >|
 | `/api/report/{reportId}` | `Delete` | DELETE report by <`ID` >|
 
